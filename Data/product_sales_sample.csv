@@ -1,0 +1,16 @@
+Sale Date,Sales Order ID,Product ID,Product Name,Quantity Sold,Unit Selling Price (AUD),Sales Value (AUD)
+12/01/2026,SO-2026-001,P001,Commercial Coffee Machine,2,6500,13000
+14/01/2026,SO-2026-002,P002,Industrial Food Mixer,3,2900,8700
+16/01/2026,SO-2026-003,P003,Convection Oven,1,5200,5200
+18/01/2026,SO-2026-004,P004,Commercial Refrigerator,2,4100,8200
+20/01/2026,SO-2026-005,P005,Preparation Bench,6,850,5100
+9/02/2026,SO-2026-006,P001,Commercial Coffee Machine,1,6600,6600
+11/02/2026,SO-2026-007,P002,Industrial Food Mixer,2,2950,5900
+13/02/2026,SO-2026-008,P003,Convection Oven,2,5300,10600
+17/02/2026,SO-2026-009,P004,Commercial Refrigerator,2,4200,8400
+20/02/2026,SO-2026-010,P005,Preparation Bench,8,875,7000
+5/03/2026,SO-2026-011,P001,Commercial Coffee Machine,2,6750,13500
+9/03/2026,SO-2026-012,P002,Industrial Food Mixer,3,3000,9000
+14/03/2026,SO-2026-013,P003,Convection Oven,1,5400,5400
+21/03/2026,SO-2026-014,P004,Commercial Refrigerator,3,4300,12900
+27/03/2026,SO-2026-015,P005,Preparation Bench,5,900,4500

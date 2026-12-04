@@ -1,0 +1,35 @@
+Date,Customer ID,Customer Name,Region,Sales Representative,Product ID,Product Name,Quantity Sold,Sales Value
+2026-01-05,C001,Harbourview Cafe,Victoria,Amelia Nguyen,P001,Commercial Coffee Machine,3,8700
+2026-01-06,C002,Central Bistro,New South Wales,Liam Patel,P002,Industrial Food Mixer,2,5200
+2026-01-07,C003,Northside Bakery,Queensland,Sophie Martin,P003,Convection Oven,1,4600
+2026-01-08,C004,Riverside Hotel,Victoria,Amelia Nguyen,P004,Commercial Refrigerator,2,7800
+2026-01-09,C005,Market Lane Catering,South Australia,Noah Williams,P005,Preparation Bench,4,3600
+2026-01-12,C001,Harbourview Cafe,Victoria,Amelia Nguyen,P001,Commercial Coffee Machine,2,5800
+2026-01-13,C002,Central Bistro,New South Wales,Liam Patel,P003,Convection Oven,2,9200
+2026-01-14,C003,Northside Bakery,Queensland,Sophie Martin,P002,Industrial Food Mixer,3,7800
+2026-01-15,C004,Riverside Hotel,Victoria,Amelia Nguyen,P004,Commercial Refrigerator,1,3900
+2026-01-16,C005,Market Lane Catering,South Australia,Noah Williams,P005,Preparation Bench,5,4500
+2026-01-19,C001,Harbourview Cafe,Victoria,Amelia Nguyen,P003,Convection Oven,1,4600
+2026-01-20,C002,Central Bistro,New South Wales,Liam Patel,P001,Commercial Coffee Machine,4,11600
+2026-01-21,C003,Northside Bakery,Queensland,Sophie Martin,P005,Preparation Bench,3,2700
+2026-01-22,C004,Riverside Hotel,Victoria,Amelia Nguyen,P002,Industrial Food Mixer,2,5200
+2026-01-23,C005,Market Lane Catering,South Australia,Noah Williams,P004,Commercial Refrigerator,1,3900
+2026-01-26,C001,Harbourview Cafe,Victoria,Amelia Nguyen,P004,Commercial Refrigerator,2,7800
+2026-01-27,C002,Central Bistro,New South Wales,Liam Patel,P005,Preparation Bench,4,3600
+2026-01-28,C003,Northside Bakery,Queensland,Sophie Martin,P001,Commercial Coffee Machine,2,5800
+2026-01-29,C004,Riverside Hotel,Victoria,Amelia Nguyen,P003,Convection Oven,2,9200
+2026-01-30,C005,Market Lane Catering,South Australia,Noah Williams,P002,Industrial Food Mixer,1,2600
+2026-02-02,C001,Harbourview Cafe,Victoria,Amelia Nguyen,P005,Preparation Bench,6,5400
+2026-02-04,C002,Central Bistro,New South Wales,Liam Patel,P004,Commercial Refrigerator,2,7800
+2026-02-06,C006,Metro Catering Group,,Daniel Wong,P001,Commercial Coffee Machine,1,2900
+2026-02-09,C003,Northside Bakery,Queensland,Sophie Martin,P003,Convection Oven,2,9200
+2026-02-12,C004,Riverside Hotel,Victoria,Amelia Nguyen,P005,Preparation Bench,2,1800
+2026-02-16,C005,Market Lane Catering,South Australia,Noah Williams,P001,Commercial Coffee Machine,1,2900
+2026-02-18,C006,Metro Catering Group,,Daniel Wong,P002,Industrial Food Mixer,1,2600
+2026-02-23,C007,Eastside Hospitality,Western Australia,,P004,Commercial Refrigerator,1,3900
+2026-02-25,C001,Harbourview Cafe,Victoria,Amelia Nguyen,P002,Industrial Food Mixer,1,2600
+2026-03-03,C002,Central Bistro,New South Wales,Liam Patel,P003,Convection Oven,1,4600
+2026-03-10,C003,Northside Bakery,Queensland,Sophie Martin,P004,Commercial Refrigerator,1,3900
+2026-03-17,C004,Riverside Hotel,Victoria,Amelia Nguyen,P001,Commercial Coffee Machine,2,5800
+2026-03-24,C005,Market Lane Catering,South Australia,Noah Williams,P003,Convection Oven,1,4600
+2026-03-31,C007,Eastside Hospitality,Western Australia,,P005,Preparation Bench,3,2700

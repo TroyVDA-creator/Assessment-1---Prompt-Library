@@ -1,0 +1,46 @@
+Return ID,Return Date,Product ID,Product Name,Quantity Returned,Defect Reason
+RET-0001,2026-01-07,P001,Commercial Coffee Machine,1,Pump failure
+RET-0002,2026-01-14,P001,Commercial Coffee Machine,2,Electrical fault
+RET-0003,2026-01-22,P001,Commercial Coffee Machine,1,Pump failure
+RET-0004,2026-02-04,P001,Commercial Coffee Machine,2,Pump failure
+RET-0005,2026-02-12,P001,Commercial Coffee Machine,1,Electrical fault
+RET-0006,2026-02-25,P001,Commercial Coffee Machine,2,Pump failure
+RET-0007,2026-03-05,P001,Commercial Coffee Machine,1,Pump failure
+RET-0008,2026-03-16,P001,Commercial Coffee Machine,2,Electrical fault
+RET-0009,2026-03-26,P001,Commercial Coffee Machine,1,Pump failure
+RET-0010,2026-01-07,P002,Industrial Food Mixer,2,Gearbox noise
+RET-0011,2026-01-14,P002,Industrial Food Mixer,1,Speed control failure
+RET-0012,2026-01-22,P002,Industrial Food Mixer,2,Gearbox noise
+RET-0013,2026-02-04,P002,Industrial Food Mixer,1,Gearbox noise
+RET-0014,2026-02-12,P002,Industrial Food Mixer,2,Speed control failure
+RET-0015,2026-02-25,P002,Industrial Food Mixer,1,Gearbox noise
+RET-0016,2026-03-05,P002,Industrial Food Mixer,2,Gearbox noise
+RET-0017,2026-03-16,P002,Industrial Food Mixer,1,Speed control failure
+RET-0018,2026-03-26,P002,Industrial Food Mixer,2,Gearbox noise
+RET-0019,2026-01-07,P003,Convection Oven,1,Temperature control fault
+RET-0020,2026-01-14,P003,Convection Oven,2,Uneven heating
+RET-0021,2026-01-22,P003,Convection Oven,1,Temperature control fault
+RET-0022,2026-02-04,P003,Convection Oven,2,Temperature control fault
+RET-0023,2026-02-12,P003,Convection Oven,1,Uneven heating
+RET-0024,2026-02-25,P003,Convection Oven,2,Temperature control fault
+RET-0025,2026-03-05,P003,Convection Oven,1,Temperature control fault
+RET-0026,2026-03-16,P003,Convection Oven,2,Uneven heating
+RET-0027,2026-03-26,P003,Convection Oven,1,Temperature control fault
+RET-0028,2026-01-07,P004,Commercial Refrigerator,2,Cooling system fault
+RET-0029,2026-01-14,P004,Commercial Refrigerator,1,Compressor noise
+RET-0030,2026-01-22,P004,Commercial Refrigerator,2,Cooling system fault
+RET-0031,2026-02-04,P004,Commercial Refrigerator,1,Cooling system fault
+RET-0032,2026-02-12,P004,Commercial Refrigerator,2,Compressor noise
+RET-0033,2026-02-25,P004,Commercial Refrigerator,1,Cooling system fault
+RET-0034,2026-03-05,P004,Commercial Refrigerator,2,Cooling system fault
+RET-0035,2026-03-16,P004,Commercial Refrigerator,1,Compressor noise
+RET-0036,2026-03-26,P004,Commercial Refrigerator,2,Cooling system fault
+RET-0037,2026-01-07,P005,Preparation Bench,1,Weld failure
+RET-0038,2026-01-14,P005,Preparation Bench,2,Leg stability issue
+RET-0039,2026-01-22,P005,Preparation Bench,1,Weld failure
+RET-0040,2026-02-04,P005,Preparation Bench,2,Weld failure
+RET-0041,2026-02-12,P005,Preparation Bench,1,Leg stability issue
+RET-0042,2026-02-25,P005,Preparation Bench,2,Weld failure
+RET-0043,2026-03-05,P005,Preparation Bench,1,Weld failure
+RET-0044,2026-03-16,P005,Preparation Bench,2,Leg stability issue
+RET-0045,2026-03-26,P005,Preparation Bench,1,Weld failure
