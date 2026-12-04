@@ -94,6 +94,19 @@ P09 (Number of Product Returns) → P10 (Monthly Returns Graph)
 
 ---
 
+## CSV Files To Use For Each Prompt
+
+| Step | CSV File |
+|------|-----------------------|
+| P01 input | sales_data.csv |
+| P03 input | product_sales_sample.csv |
+| P04 input | product_standard_costs_sample.csv |
+| P06 input | daily_material_usage_standard_vs_actual_sample.csv |
+| P07 input | daily_production_performance_actual_sample.csv |
+| P09 input | product_returns_defect_reasons_sample.csv |
+
+---
+
 ## ⚙️ Prompting Strategies Used
 
 | Strategy | Prompts | Why chosen |
