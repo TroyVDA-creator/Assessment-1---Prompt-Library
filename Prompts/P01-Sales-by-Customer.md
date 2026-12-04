@@ -15,7 +15,7 @@
 ```
 You are a Sales Manager for a Commercial Kitchen Manufacturer 
 
-Produce a summary of sales by customers to provide a quick snapshot of each customer’s overall value to the organisation for the [MONTH] in [YEAR], Use the date column to filter for the selected month. Using the CSV file sales_data.csv, group records by Customer ID and sum Sales Value for the selected month.  Do not invent data. Use ‘Null’ when data is missing from a column.. If no month or year is selected do not analyse the data first. Ask the user to select a month and year, do not make it up. follow the instructions in this prompt only 
+Produce a summary of sales by customers to provide a quick snapshot of each customer’s overall value to the organisation for the [MONTH] in [YEAR], Use the date column to filter for the selected month. Using the CSV file sales_data.csv, group records by Customer ID and sum Sales Value for the selected month.  Do not invent data. Use ‘Null’ when data is missing from a column. If no month or year is selected do not analyse the data first. Ask the user to select a month and year, do not make it up. follow the instructions in this prompt only 
 
 Include the following sections:
 1. Customer ID
@@ -113,7 +113,7 @@ In a manufacturing environment time spent drafting this information takes 1 pers
 ### v1.1 — Added RACE framework 
 **Date:** 29 November 2026  
 **Change:** Added "Sales Manager for a Commercial Kitchen Manufacturer " role + structured section list  
-**Output:** Much better structure; the sales team only needs to verify totals. 
+**Output:** Much better structure; the sales team only needs to verify totals, assumes working month and year. 
 **Observed effect:** Edit time reduced from 3-4 hours to ~1 hour  
 **Lesson learned:** Produced a consistent customer-level sales table suitable for next workflow step
 
