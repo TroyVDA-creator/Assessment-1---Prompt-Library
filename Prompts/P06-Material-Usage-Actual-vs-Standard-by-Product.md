@@ -24,7 +24,7 @@ Include the following sections:
 4. Actual Usage
 5. Variance
 
-Expected output for Table 1
+Expected output for Table 1 named "Material Usage Variance"
 Format: Easy to Read Table format, Date format DD/MM/YY
 Length: 5 columns for titles outlined above, with one row per Material
 Do not include:  Product ID, Product Name, Unit of measure, Units Produced, Standard Usage per Unit, do not add additional information 
@@ -38,13 +38,11 @@ Include the following sections:
 4. Actual Usage 
 5. Percentage Variance
 
-Expected output for Table 2
+Expected output for Table 2 named "Product Material Variance"
 Format: Easy to Read Table format 
 Length: 5 columns for titles outlined above,
 
-Do not explain what you did or did not do. Show only the two tables and a summary of the worst-performing products and materials.
-
-If a product-material usage variance is greater than 5% or less than −5%, flag it as: “Check Production: [Product] for [Material].”
+Do not explain what you did or did not do. Show only the two tables and Check Production as outlined If a product-material usage variance is greater than 5% or less than −5%, flag it as: “Check Production: [Product] for [Material].”
 ```
 
 **Placeholders to fill:**

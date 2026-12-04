@@ -13,7 +13,7 @@
 > Copy this exactly into your AI tool. Replace all `[PLACEHOLDERS]` before running.
 
 ```
-Playing the same role from the first prompt and using the data from the first prompt build a table to calculate the the profit margin as a percentage of sales (Sales Value - Standard Cost)/Sales Value for each product. Using the CSV file product_standard_costs_sample.csv times by the number of items sold calculated in the previous output. Check whether the data is complete. If any cell is [NULL], advise the user to check the data before producing the table. Follow the instructions in this prompt only.
+Playing the same role from the first prompt and using the data from the first prompt build a table to calculate the profit margin as a percentage of sales (Sales Value - Standard Cost)/Sales Value for each product. Using the CSV file product_standard_costs_sample.csv times by the number of items sold calculated in the previous output. Check whether the data is complete. If any cell is [NULL], advise the user to check the data before producing the table. Follow the instructions in this prompt only.
 
 Include the following sections:
 1. Product ID

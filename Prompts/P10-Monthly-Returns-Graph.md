@@ -22,7 +22,7 @@ Include the following sections:
 Format: Simple Bar chart for product returns
 Style: Product Name x-axis and Total Quantity Returned y-axis. Show only the month and year selected in the previous prompt. 
 
-As well as a visual bar chart, respond in JSON so the user can input into an external visual system e.g. Power BI or Tableau. Use the same csv file from the pervious prompt to get the information to compare months 
+As well as a visual bar chart, respond in JSON so the user can input into an external visual system e.g. Power BI or Tableau. Use the same csv file from the previous prompt to get the information to compare months 
 
 In the JSON output using the from the previous prompt product_returns_defect_reasons_sample.csv include:
 - filter to compare months for year selected in previous prompt 
